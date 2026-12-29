@@ -1,0 +1,9 @@
+/* stylelint-disable value-keyword-case */
+// Primary font URLs loaded once from basic/_fonts.scss (Barlow Condensed, Plus Jakarta Sans, Material Symbols).
+
+.site-basic,
+.site-resmed,
+.site-financial,
+.site-services {
+  --font-family: var(--font-body);
+}

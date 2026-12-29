@@ -1,0 +1,215 @@
+/* stylelint-disable no-duplicate-selectors */
+@import 'src/assets/sass/abstracts/mixins';
+
+// Rich text attachment icons — Material Symbols Outlined (ligatures)
+.field-filetypeicon > a > span,
+.pdf,
+.xls,
+.xlsx,
+.pptx,
+.ppt,
+.docx,
+.doc,
+.bmp,
+.png,
+.jpg,
+.jpeg,
+.psd,
+.gif,
+.avi,
+.mp4,
+.wmv,
+.mov,
+.mp3,
+.wma,
+.txt,
+.zip {
+  display: inline-block;
+  box-sizing: border-box;
+  font-weight: normal;
+  width: 15px;
+  height: 21px;
+  margin: 0;
+  padding: 0;
+  position: relative;
+
+  &::before {
+    @include material-symbols-outlined;
+
+    font-size: 16px !important;
+    position: absolute;
+    display: block;
+    top: 50%;
+    margin: 0;
+    padding: 0;
+    transform: translateY(-50%);
+  }
+}
+
+.field-filetypeicon span::before {
+  content: 'insert_drive_file';
+}
+
+.field-filetypeicon {
+  .pdf::before {
+    content: 'picture_as_pdf';
+  }
+
+  .xlsx,
+  .xls {
+    &::before {
+      content: 'table_chart';
+    }
+  }
+
+  .pptx,
+  .ppt {
+    &::before {
+      content: 'slideshow';
+    }
+  }
+
+  .docx,
+  .doc {
+    &::before {
+      content: 'article';
+    }
+  }
+
+  .bmp,
+  .png,
+  .jpg,
+  .jpeg,
+  .psd,
+  .gif,
+  .tif {
+    &::before {
+      content: 'image';
+    }
+  }
+
+  .avi,
+  .mp4,
+  .wmv,
+  .mov,
+  .mpg,
+  .mkv,
+  .vp6,
+  .vid,
+  .rv,
+  .webm,
+  .swf,
+  .flv,
+  .m4v,
+  .h264,
+  .mk3d,
+  .gifv,
+  .oggv,
+  .movie,
+  .divx {
+    &::before {
+      content: 'movie';
+    }
+  }
+
+  .mp3,
+  .wma,
+  .wav,
+  .fla,
+  .flac,
+  .ra,
+  .rma,
+  .aif,
+  .aiff,
+  .aa,
+  .aac,
+  .mid,
+  .midi,
+  .aax,
+  .ac3,
+  .au,
+  .ogg,
+  .avr,
+  .m4a,
+  .mp4a,
+  .amz,
+  .mka,
+  .asx,
+  .pcm,
+  .m3u,
+  .xwma {
+    &::before {
+      content: 'audio_file';
+    }
+  }
+
+  .txt::before {
+    content: 'description';
+  }
+
+  .zip,
+  .zipx,
+  .rar,
+  .tar,
+  .gz,
+  .dmg,
+  .iso {
+    &::before {
+      content: 'folder_zip';
+    }
+  }
+
+  .css,
+  .js,
+  .py,
+  .git,
+  .cpp,
+  .h,
+  .ini,
+  .config {
+    &::before {
+      content: 'code';
+    }
+  }
+
+  .exe,
+  .jar,
+  .dll,
+  .bat,
+  .pl,
+  .scr,
+  .msi,
+  .app,
+  .deb,
+  .apk,
+  .vb,
+  .prg,
+  .sh {
+    &::before {
+      content: 'settings_applications';
+    }
+  }
+
+  .com,
+  .net,
+  .org,
+  .edu,
+  .gov,
+  .mil,
+  .html,
+  .htm,
+  .xhtml,
+  .jhtml,
+  .php,
+  .php3,
+  .php4,
+  .php5,
+  .phtmle,
+  .asp,
+  .aspx,
+  .cfm {
+    &::before {
+      content: 'link';
+    }
+  }
+}
