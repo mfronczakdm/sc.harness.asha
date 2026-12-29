@@ -1,0 +1,214 @@
+﻿---
+ID: "aee85db7-8fc6-4ced-9ef6-36cc5db826f8"
+Parent: "a7a1aa89-2c34-4e99-984c-8abd91a9ef68"
+Template: "f83ccefd-fc41-4a60-9882-8f7ea5cf41a8"
+Path: "/sitecore/content/public-sector/mns/Home/articles/beware-of-financial-online-scams"
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{63CC4D0D-63F1-4BFB-BF63-7EC9D231AFA8}"
+- ID: "ad26114f-29dd-4ef9-b5bf-1d64d558872d"
+  Hint: BackgroundImage
+  Value: |
+    <image mediaid="{35F39FDD-E0B3-4E7B-8B38-F38E23E3E6D6}" alt="Blurred background image - fountain pen on notebook" height="" width="" hspace="" vspace="" />
+- ID: "ba2b872d-f67d-40dc-be41-6366b7030144"
+  Hint: Thumbnail
+  Value: |
+    <Image src="https://jzi-verticals.sitecoresandbox.cloud/api/public/content/fbf8c4e98ad946918c04f8836835e416?v=6d78a762" dam-id="VYJZrjeJQlilFTN7m0-kHg" width="1600" height="800" dam-content-type="Image" thumbnailsrc="https://jzi-verticals.sitecoresandbox.cloud/api/gateway/97921/thumbnail" />
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{158FE888-559F-46CE-83E0-C8453BB58F24}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "f30cb197-818e-475a-b1c0-d11a89a932f9"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{1333C7A2-2A6C-4310-AE74-8D5DE936F8B3}">
+          <p:d />
+        </r>
+        <r
+          uid="{B7A6BEC5-9E4C-400F-8A82-0A76407540D9}"
+          p:before="*"
+          s:ds="8B77A0C5-7CF9-4AB0-98F3-A46E328A123B"
+          s:id="{9D7DE58D-9DA4-43D8-8371-3C728A582ADC}"
+          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=1"
+          s:ph="/headless-main/sxa-article-content/article-meta-0-1" />
+        <r
+          uid="{6E13C7F1-B953-4BB4-A4E4-B4D9F94A7B49}"
+          p:after="*[1=2]"
+          s:ds="1238A1D9-CCF7-433A-9082-936B26D07FA5"
+          s:id="{9D7DE58D-9DA4-43D8-8371-3C728A582ADC}"
+          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;FieldNames&amp;Styles&amp;RenderingIdentifier&amp;CSSStyles&amp;DynamicPlaceholderId=2"
+          s:ph="/headless-main/sxa-article-content/article-meta-0-1" />
+      </d>
+    </r>
+Languages:
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "3c876fcc-ce52-4979-b4d8-5d41df18066c"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: People of the Horse
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "03117268-f84f-4fd8-ad9e-5990b3a21fe6"
+      Hint: Content
+      Value: |
+        <div class="ck-content"><h3><strong>History carried forward</strong></h3><p>&nbsp;When horses were introduced to North America in the late 1600’s, Indigenous people quickly developed a profound connection to the animals. The Métis became incredibly adept riders, bareback marksmen, and hunters. The taming and training methods are still used today. That relationship to the horse is why Métis were bestowed with the title ‘People of the Horse’.</p><p>“In Cree, we call them mistatim…that means big dog. We used to use dogs for carrying goods around, teepees and stuff like that.”</p><figure><p><img src="https://mns.ca/uploads/public/Screenshot%202026-06-18%20at%2011.00.25%E2%80%AFAM.png" alt="Screenshot 2026-06-18 at 11.00.25 AM.png (763 KB)" width="748" height="830" /></p></figure><p>Elder Ivor Wayne Burns has almost a visceral response when he speaks of the magnificent animals. He’s been working with horses since he was six years old and says he learned his taming techniques from his father and grandfather.</p><p>“We didn’t buck them out, we broke them with kindness. We broke them with trust and loving. They have no trust for you, they have no loyalty for you. You have to earn that trust and that loyalty from a horse. When they got close enough to us, we breathed into their nostrils. They can smell trust, kindness, caring and sharing. When they trust you, then they’re easy to work with.”</p><p>At age 14, Elder Burns was wagon racing – then came his life-long passion for the Indian Relay. Having seen wins and losses over the span of his career, the now 71-year-old watches his grandsons heat up the track and bring home the buckles. He’s passed along what he learned so many years ago from his grandfather and is a mainstay at the annual Batoche festival.</p><h3><strong>New events bring more excitement to Batoche</strong></h3><p>Mounted shooting is a new addition to the cultural and sporting lineup, bringing time-honoured Métis horsemanship to modern-day competition. During the traditional buffalo hunt, Métis marksmen relied on their highly trained horses to run into a chaotic herd, leaving their hands free to load and shoot their long guns at a full gallop. That deep connection between man and horse can still be seen at Batoche.</p><figure><p><img src="https://mns.ca/uploads/public/Mounted%20shooting.jpg" alt="Mounted shooting.jpg (19 KB)" width="315" height="230" /></p></figure><p>“It’s fun to bring an old west tradition into a modern new building.”</p><p>President of the Saskatchewan Cowboy Mounted Shooting Association (SCMSA), Lucas Thiessen says mounted shooting dates back to the Batoche resistance and a fighting tactic of Gabrielle Dumont’s. Thiessen believes the tradition became sport in the 80’s.</p><p>“There was group of them in Arizona, and they started setting up bottles in cactuses in the desert and we use blank ammunition now but when they started, they were using live ammunition and they would run through the desert and shoot bottles out of cactuses…..I tried it and I went home and ordered a set of guns to use in it.”</p><p>Raised in a horse training family himself, Lucas started riding competitively 12 years ago. Today, he’s among the elite riders running the course in under nine seconds. Interestingly, the sport is dominated by women. Thiessen watches his 4-year-old daughter, Remi ride, shooting with her cap gun. Mounted shooting is on the decline in Canada, because Canadian gun laws ban the import and sale of six shooters, even without ammunition.</p><p><i><strong><em>Watch and listen as Lucas Thiessen describes Mounted Shooting</em></strong></i> <a href="https://youtu.be/R_j8Idz8LC0">here.&nbsp;</a></p><p>Both Indian Relay and Mounted Shooting showcase the traditional Métis “running start” technique, a practice that originated during the historic bison hunt. Métis hunters would wait for the official signal before charging at full gallop into the herd. Remove the bison, and the concept closely resembles flat racing – another new event featured at the Vermette Racetrack in Batoche. Flat racing typically relies on Thoroughbreds, horses renowned for their speed and stamina, while success also depends on the skill, strength, and strategy of their riders.</p><figure><p><img src="https://mns.ca/uploads/public/20230721_123611.jpg.jpeg" alt="20230721_123611.jpg.jpeg (4.04 MB)" width="4000" height="3000" /></p></figure><p><i><em>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;MN–S Environment Director and Batoche track lead w/family at Batoche 2025</em></i></p><p>Batoche track lead, Brent Laroque said, “After every festival, events are assessed and new events are considered for potential adds the next time. Flat racing and Mounted Shooting are based on Métis culture, not to mention the fact they’re action packed. So, it’s a great way to enhance the Batoche experience and grab the attention of the kids. They’re the next generation and it gives them a new appreciation of their history.”</p><p>With the excitement at the Vermette Raceway kicking up another notch, you won’t want to miss a minute of the action. See you at the track!</p><h3>Vermette Raceway Schedule – Back to Batoche Days 2026</h3><h3>(all times are weather reliant)</h3><p><br /><strong>Thursday July 16</strong></p><p>2pm - NWSCCA Chariots</p><p>4pm - NWSCCA Chuckwagons</p><p>6pm - CPCA Chuckwagons</p><p><strong>Friday July 17</strong></p><p>12:30pm - NWSCCA Chariots</p><p>2:30pm - NWSCCA Chuckwagons</p><p>4:30pm - Flat Races</p><p>5:00pm - Mounted Shooting</p><p>6:00pm - CPCA Chuckwagons</p><p>7:30pm - Indian Relay</p><p><strong>Saturday July 18</strong></p><p>12:30pm - NWSCCA Chariots</p><p>2:30pm - NWSCCA Chuckwagons</p><p>4:30pm - Flat Races</p><p>5:30pm - CPCA Chuckwagons</p><p>7:00pm - Indian Relay</p><p><strong>Sunday July 19</strong></p><p>1:00pm CPCA Chuckwagons</p><p>2:30pm CPCA Award Ceremony</p><p>3:00pm Flat Races</p><p>3:00pm Indian Relay</p><p>For complete Back to Batoche details, go to <a href="https://mns.ca/news/newsroom/news/634/backtobatoche.ca.">backtobatoche.ca.</a></p></div>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260831T193741Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{13D6CCE7-A6C3-4EE1-A1D9-8A8E34225ED7}"
+    - ID: "3e700dce-26eb-4bf0-990f-9d9fe555990d"
+      Hint: Excerpt
+      Value: "A favorite at the Back to Batoche Days festival, the Indian Relay is among the events at the Vermette Raceway. And there’s some exciting new additions to the line-up this year, all bring Métis tradition to a new generation."
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Beware of financial online scams
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\johannes.zijlstra@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e57d8729-ee86-447e-97f0-64c296e3766a"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\johannes.zijlstra@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260901T205353Z
+    - ID: "e81c4912-a4d2-4466-842c-02f0b2c9dc42"
+      Hint: Title
+      Value: People of the Horse
+- Language: "fr-CA"
+  Fields:
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: "Méfiez-vous des arnaques financières en ligne"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "03117268-f84f-4fd8-ad9e-5990b3a21fe6"
+      Hint: Content
+      Value: |
+        <p>Dans un monde de plus en plus numérique, la commodité des transactions financières en ligne s'accompagne d'un risque : la menace des escroqueries et des fraudes. À mesure que la technologie avance, les tactiques des cybercriminels évoluent également, rendant essentiel pour les individus de rester vigilants et informés afin de protéger leur argent durement gagné. Voici quelques arnaques financières en ligne courantes à connaître et des conseils pour éviter d'en être victime.</p>
+        
+        <p><strong>Arnaques par phishing</strong></p>
+        <p>Les arnaques par phishing impliquent des tentatives frauduleuses d'obtenir des informations sensibles, telles que des noms d'utilisateur, des mots de passe et des détails de carte de crédit, en se faisant passer pour des entités de confiance. Ces arnaques se présentent souvent sous la forme d'emails, de messages texte ou de sites web trompeurs qui semblent légitimes mais sont conçus pour inciter les individus à divulguer leurs informations personnelles.</p>
+        <p style="margin-left: 40px;"><strong>Conseil</strong> : Soyez prudent avec les emails ou messages non sollicités demandant des informations personnelles ou financières. Vérifiez la légitimité de l'expéditeur en contactant directement l'organisation via des canaux officiels, tels que leur site web ou leur service clientèle.</p>
+        
+        <p><strong>Arnaques d'investissement</strong></p>
+        <p>Les arnaques d'investissement promettent des rendements élevés avec peu ou pas de risque, ciblant souvent des individus cherchant à faire fructifier leur argent rapidement. Ces arnaques peuvent inclure des systèmes frauduleux tels que les systèmes de Ponzi, les pyramides ou des opportunités d'investissement factices promettant des rendements irréalistes ou des bénéfices garantis.</p>
+        <p style="margin-left: 40px;"><strong>Conseil</strong> : Faites preuve de prudence lorsque vous êtes approché par des opportunités d'investissement qui semblent trop belles pour être vraies. Effectuez des recherches approfondies et demandez conseil à des professionnels financiers réputés avant de prendre des décisions d'investissement.</p>
+        
+        <p><strong>Arnaques de shopping en ligne</strong></p>
+        <p>Les arnaques de shopping en ligne impliquent des sites web ou des vendeurs frauduleux qui proposent des produits contrefaits ou inexistants à des prix attractifs pour attirer les acheteurs sans méfiance. Ces arnaques peuvent conduire les individus à payer pour des biens qu'ils ne reçoivent jamais ou à recevoir des produits de qualité inférieure à ce qui était annoncé.</p>
+        <p style="margin-left: 40px;"><strong>Conseil</strong> : Achetez uniquement sur des sites web réputés et de confiance, et méfiez-vous des offres qui semblent trop belles pour être vraies. Recherchez des options de paiement sécurisées et lisez les avis d'autres clients avant de faire un achat.</p>
+        
+        <p><strong>Arnaques de romance</strong></p>
+        <p>Les arnaques de romance impliquent des individus se faisant passer pour des partenaires romantiques potentiels afin d'établir la confiance et de manipuler les victimes pour qu'elles leur envoient de l'argent ou des informations personnelles. Ces arnaques surviennent souvent sur les réseaux sociaux, les sites de rencontres ou les forums en ligne où les cybercriminels ciblent des personnes vulnérables à la recherche de compagnie.</p>
+        <p style="margin-left: 40px;"><strong>Conseil</strong> : Soyez prudent lorsque vous communiquez avec des individus en ligne, surtout s'ils demandent une aide financière ou divulguent des informations personnelles dès le début de la relation. Évitez de partager des informations sensibles avec des inconnus et envisagez de vérifier leur identité par d'autres moyens avant d'aller plus loin.</p>
+        
+        <p><strong>Conclusion</strong></p>
+        <p>Pour vous protéger des arnaques financières en ligne, il est nécessaire de rester informé, de faire preuve de scepticisme et de prendre des mesures proactives pour protéger vos informations personnelles et financières. En restant informé et en faisant preuve de prudence lors des transactions en ligne, vous pouvez réduire le risque de tomber victime de ces arnaques et profiter d'une expérience en ligne plus sécurisée.</p>
+        <p>Souvenez-vous, si quelque chose semble suspect ou trop beau pour être vrai, c'est probablement le cas. Restez vigilant, faites confiance à vos instincts et donnez toujours la priorité à votre sécurité financière.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260831T193836Z
+    - ID: "3e700dce-26eb-4bf0-990f-9d9fe555990d"
+      Hint: Excerpt
+      Value: Les arnaques financières en ligne constituent une menace importante pour la sécurité financière des individus, nécessitant une vigilance accrue et de la prudence. Restez vigilant contre les tentatives de phishing, les stratagèmes d'investissement et les fraudes liées aux achats en ligne pour vous protéger.
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: "Méfiez-vous des arnaques financières en ligne"
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\johannes.zijlstra@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "8d08c35e-f476-4662-a648-b870ee554e9a"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\johannes.zijlstra@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260831T193954Z
+    - ID: "e81c4912-a4d2-4466-842c-02f0b2c9dc42"
+      Hint: Title
+      Value: "Protégez-vous : Méfiez-vous des arnaques financières en ligne"
+- Language: "ja-JP"
+  Fields:
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: 金融オンライン詐欺に注意
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "03117268-f84f-4fd8-ad9e-5990b3a21fe6"
+      Hint: Content
+      Value: |
+        <p>ますますデジタル化が進む世界では、オンライン金融取引の利便性は、詐欺や詐欺の脅威というリスクを伴います。 テクノロジーが進歩するにつれ、サイバー犯罪者の手口も巧妙になり、個人が苦労して稼いだお金を守るためには、常に警戒し、情報を得ることが不可欠となっている。 ここでは、注意すべき一般的なオンライン金融詐欺の手口と、被害に遭わないためのヒントをご紹介します。</p>
+        <p><strong>フィッシング詐欺</strong></p>
+        <p>フィッシング詐欺は、信頼できる団体になりすまして、ユーザー名、パスワード、クレジットカード情報などの機密情報を不正に入手しようとするものです。 このような詐欺は、多くの場合、合法的に見えるが、個人情報を開示するように個人をだますように設計された詐欺的な電子メール、テキストメッセージ、またはウェブサイトの形で来る。</p>
+        <p style="margin-left: 40px;"><strong>ヒント</strong>: 個人情報や財務情報を要求する迷惑メールやメッセージには注意しましょう。 ウェブサイトやカスタマーサービス・ホットラインなど、公式のルートを通じてその組織に直接連絡し、送信者の正当性を確認しましょう。</p>
+        <p><strong>投資詐欺</strong></p>
+        <p>投資詐欺は、ほとんどリスクを負わずに高いリターンを約束するもので、多くの場合、すぐに資産を増やしたいと考えている無防備な個人をターゲットにしている。 このような詐欺には、ねずみ講、マルチ商法、または非現実的なリターンや保証された利益を約束する偽の投資機会などの詐欺的スキームが含まれることがあります。</p>
+        <p style="margin-left: 40px;"><strong>ヒント</strong>: あまりに良さそうに聞こえる投資機会には注意が必要だ。 投資を決定する前に、十分な調査を行い、信頼できる金融の専門家に助言を求めましょう。</p>
+        <p><strong>オンラインショッピング詐欺</strong></p>
+        <p>オンライン・ショッピング詐欺は、詐欺的なウェブサイトや販売者が、偽造品や実在しない商品を魅力的な価格で提供し、疑うことを知らない購入者を誘い込むものである。 このような詐欺は、実際には届かない商品の代金を支払ったり、広告に掲載されていた商品と比較して品質の劣る商品を受け取ったりする可能性があります。</p>
+        <p style="margin-left: 40px;"><strong>ヒント</strong>: 評判が良く、信頼できるウェブサイトからのみ買い物をし、良すぎると思われるお得な情報には注意すること。 購入する前に、安全な支払い方法を探し、他の顧客からのレビューを読みましょう。</p>
+        <p><strong>ロマンス詐欺</strong></p>
+        <p>ロマンス詐欺は、恋愛相手候補を装って信用を築き、被害者を操って金銭や個人情報を送らせようとするものである。 このような詐欺は、ソーシャルメディア・プラットフォーム、出会い系ウェブサイト、またはオンライン・フォーラムで発生することが多く、サイバー犯罪者は交際相手を求める脆弱な個人をターゲットにしています。
+        </p>
+        <p style="margin-left: 40px;"><strong>ヒント</strong>: オンライン上で個人と連絡を取る場合、特に相手が金銭的な援助を求めたり、関係の初期に個人情報を開示したりする場合は注意が必要です。 見知らぬ人と機密情報を共有することは避け、それ以上関わる前に他の手段で相手の身元を確認することを検討しましょう。</p>
+        <p><strong>結論</strong></p>
+        <p>金融オンライン詐欺から身を守るには、意識と懐疑心、そして個人情報と金融情報を守るための積極的な対策が必要です。 オンライン取引を行う際には、常に情報を入手し、注意を払うことで、詐欺の被害に遭うリスクを減らし、より安全なオンライン取引を楽しむことができます。</p>
+        <p>怪しいと思ったり、出来すぎだと思ったりしたら、おそらくそうであることを忘れないでほしい。 用心深く、自分の直感を信じ、常に経済的な安全を優先させましょう。</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20260831T193836Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{13D6CCE7-A6C3-4EE1-A1D9-8A8E34225ED7}"
+    - ID: "3e700dce-26eb-4bf0-990f-9d9fe555990d"
+      Hint: Excerpt
+      Value: オンライン金融詐欺は、個人の経済的安全にとって重大な脅威であり、高い意識と注意が必要である。 フィッシング詐欺、投資詐欺、オンライン・ショッピング詐欺などに対する警戒を怠らず、オンラインで自分の身を守りましょう。
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: 金融オンライン詐欺に注意
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\johannes.zijlstra@sitecore.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0e29c5d9-f439-4105-b5c8-015be4c1f68b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\johannes.zijlstra@sitecore.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20260831T193954Z
+    - ID: "e81c4912-a4d2-4466-842c-02f0b2c9dc42"
+      Hint: Title
+      Value: 自分の身は自分で守る： 金融オンライン詐欺に注意

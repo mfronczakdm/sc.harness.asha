@@ -1,0 +1,456 @@
+# GBTS Sitecore component manifest
+# Rebuilt from the live education/gbts site and the local SXA component map.
+
+project:
+  siteCollection: "education"
+  siteName: "gbts"
+  sdk: "@sitecore-content-sdk/nextjs"
+  renderingsRoot: "/sitecore/layout/Renderings/Project/Financial"
+  projectTemplatesRoot: "/sitecore/templates/Project/Financial"
+  dataRoot: "/sitecore/content/education/gbts/Data"
+  projectFoldersRoot: "/sitecore/templates/Project/Financial/Folders"
+  renderingParamsRoot: "/sitecore/templates/Project/Financial/Rendering Parameters"
+  headlessVariantsRoot: "/sitecore/content/education/gbts/Presentation/Headless Variants"
+
+availableRenderings:
+  path: "/sitecore/content/education/gbts/Presentation/Available Renderings/Page Content"
+  itemId: "{F38A0AE9-2370-427F-841D-E6B06D5BB6AD}"
+  lastKnownValue: "{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}|{3836D951-BB14-43AC-9231-649B7F245DC5}|{8094185B-4C72-40C8-B005-C6ED91708754}|{F9905F68-21E8-4C6F-8B89-56BB99020D31}|{CCC3A815-5DE9-4529-BAD5-874548667D66}|{AD385021-CE2B-4FC1-89AA-207D408034A8}|{35075000-760E-4FF3-BD1C-F2EEBA251DCB}|{333DEF3E-C272-4AD9-A493-8D5CCAE08312}|{1F52FB4E-FB4B-40ED-A5D8-F8F9784B36F2}|{20E5EA95-6B50-49CD-8852-433B7C565F06}|{3A9A9D22-C092-4B54-9511-EB202CEABE8D}|{75464A5E-CBB7-4F96-BBBC-104AFE57923A}|{B7CDF75E-716A-4C59-B9B1-CD970AE0A4AE}|{1A375FAC-6CC1-4A5A-A159-9BC6DBC66B80}|{200920AD-9645-4CB2-B72A-C7D8278E709F}"
+  lastUpdatedAt: "2026-09-09T02:00:00Z"
+
+components:
+  - name: "Eyebrow"
+    displayName: "Eyebrow"
+    kind: "context-only"
+    category: "Navigation"
+    status: "complete"
+    react:
+      filePath: "src/components/navigation/Eyebrow.tsx"
+      componentMapKey: "Eyebrow"
+      variants: ["Default"]
+    rendering:
+      itemId: "{5F765231-1DA9-467A-8B35-2171CCE313C1}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Navigation/Eyebrow"
+      componentName: "Eyebrow"
+      datasourceRequired: false
+
+  - name: "Header"
+    displayName: "Header"
+    kind: "context-only"
+    category: "Navigation"
+    status: "complete"
+    react:
+      filePath: "src/components/navigation/Header.tsx"
+      componentMapKey: "Header"
+      variants: ["Default", "WithLogoImage"]
+    rendering:
+      itemId: "{81317D3B-F929-426A-83EC-421982F8F1E6}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Navigation/Header"
+      componentName: "Header"
+      datasourceRequired: false
+
+  - name: "Hero"
+    displayName: "Hero"
+    kind: "simple"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/Hero.tsx"
+      componentMapKey: "Hero"
+      variants: ["Default"]
+    templates:
+      datasource:
+        itemId: "{90D315E8-AA42-4B23-A7EB-4491396453F8}"
+        path: "/sitecore/templates/Project/Financial/Components/Hero"
+        fields: ["Image", "Link", "Text", "Title"]
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/Hero"
+      itemId: ""
+    rendering:
+      itemId: "{B7CDF75E-716A-4C59-B9B1-CD970AE0A4AE}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Page Content/Hero"
+      componentName: "Hero"
+      datasourceRequired: true
+
+  - name: "HeroBanner"
+    displayName: "Hero Banner"
+    kind: "simple"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/HeroBanner.tsx"
+      componentMapKey: "HeroBanner"
+      variants: ["Default"]
+    templates:
+      datasource:
+        itemId: "{0089BCB3-0117-43F2-A760-0771D5FF7417}"
+        path: "/sitecore/templates/Project/Financial/Components/HeroBanner"
+        fields: ["Title", "Cta1", "Cta2", "Icon", "Image", "Tagline", "Text"]
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/Hero Banner"
+      itemId: ""
+    rendering:
+      itemId: "{0E8CC47E-32D6-4F55-A7BF-E713ABD06323}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Page Content/HeroBanner"
+      componentName: "HeroBanner"
+      datasourceRequired: true
+
+  - name: "HeadingCta"
+    displayName: "Heading CTA"
+    kind: "simple"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/HeadingCta.tsx"
+      componentMapKey: "HeadingCta"
+      variants: ["Default", "Compact", "PageHeading", "Centered"]
+    templates:
+      datasource:
+        itemId: "{FA136527-6302-471D-83AB-E66FC72BDA99}"
+        path: "/sitecore/templates/Project/Financial/Components/Heading CTA"
+        fields: ["Eyebrow", "Heading", "Link", "Text"]
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/Heading CTA"
+      itemId: ""
+    rendering:
+      itemId: "{89E1D547-7CD6-4EF0-9A27-1E99410797DD}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Page Content/Heading CTA"
+      componentName: "HeadingCta"
+      datasourceRequired: true
+
+  - name: "PromoCta"
+    displayName: "Promo CTA"
+    kind: "simple"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/PromoCta.tsx"
+      componentMapKey: "PromoCta"
+      variants: ["Default", "WithPlaceholderColumn", "WithBackgroundImage"]
+    templates:
+      datasource:
+        itemId: "{C0943942-AE0F-4205-86FA-84884CCE4A53}"
+        path: "/sitecore/templates/Project/Financial/Components/Promo CTA"
+        fields: ["Eyebrow", "Image", "Link", "Link2", "Subtitle", "Text", "Title"]
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/Promo CTA"
+      itemId: ""
+    rendering:
+      itemId: "{1A375FAC-6CC1-4A5A-A159-9BC6DBC66B80}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Page Content/Promo CTA"
+      componentName: "PromoCta"
+      datasourceRequired: true
+
+  - name: "CtaBanner"
+    displayName: "CTA Banner"
+    kind: "simple"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/CtaBanner.tsx"
+      componentMapKey: "CtaBanner"
+      variants: ["Default", "LargeImage"]
+    templates:
+      datasource:
+        itemId: "{4900D7E5-61B0-483A-A9D6-69419D4D5982}"
+        path: "/sitecore/templates/Project/Financial/Components/CTA Banner"
+        fields: ["Eyebrow", "Icon", "Image", "Link", "Text", "Title"]
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/CTA Banner"
+      itemId: ""
+    rendering:
+      itemId: "{488B8AC0-0EF9-4F6F-8711-78BA182B2C4C}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Page Content/CTA Banner"
+      componentName: "CtaBanner"
+      datasourceRequired: true
+
+  - name: "TwoColumnCta"
+    displayName: "Two Column CTA"
+    kind: "simple"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/TwoColumnCta.tsx"
+      componentMapKey: "TwoColumnCta"
+      variants: ["Default"]
+    templates:
+      datasource:
+        itemId: "{1812BF3E-6BDD-466D-99B2-0D7CEBB020FC}"
+        path: "/sitecore/templates/Project/Financial/Components/Two Column CTA"
+        fields: ["Image1", "Link1", "Text1", "Title1", "Image2", "Link2", "Text2", "Title2"]
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/Two Column CTA"
+      itemId: ""
+    rendering:
+      itemId: "{3A9A9D22-C092-4B54-9511-EB202CEABE8D}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Page Content/Two Column CTA"
+      componentName: "TwoColumnCta"
+      datasourceRequired: true
+
+  - name: "ThreeColumnCta"
+    displayName: "Three Column CTA"
+    kind: "simple"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/ThreeColumnCta.tsx"
+      componentMapKey: "ThreeColumnCta"
+      variants: ["Default", "WithIcons", "WithIconsCompact"]
+    templates:
+      datasource:
+        itemId: "{148D07BA-F923-4FB2-8907-0BD440D5DB44}"
+        path: "/sitecore/templates/Project/Financial/Components/Three Column CTA"
+        fields: ["Video1", "Image1", "Link1", "SubText1", "Text1", "Video2", "Image2", "Link2", "SubText2", "Text2", "Video3", "Image3", "Link3", "SubText3", "Text3"]
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/Three Column CTA"
+      itemId: ""
+    rendering:
+      itemId: "{AD385021-CE2B-4FC1-89AA-207D408034A8}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Page Content/Three Column CTA"
+      componentName: "ThreeColumnCta"
+      datasourceRequired: true
+
+  - name: "FourColumnCta"
+    displayName: "Four Column CTA"
+    kind: "simple"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/FourColumnCta.tsx"
+      componentMapKey: "FourColumnCta"
+      variants: ["Default"]
+    templates:
+      datasource:
+        itemId: "{1B694EF9-154D-429A-9C3F-D7774CD4A852}"
+        path: "/sitecore/templates/Project/Financial/Components/Four Column CTA"
+        fields: ["Image1", "Link1", "Text1", "Title1", "Image2", "Link2", "Text2", "Title2", "Image3", "Link3", "Text3", "Title3", "Image4", "Link4", "Text4", "Title4"]
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/Four Column CTA"
+      itemId: ""
+    rendering:
+      itemId: "{35075000-760E-4FF3-BD1C-F2EEBA251DCB}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Page Content/Four Column CTA"
+      componentName: "FourColumnCta"
+      datasourceRequired: true
+
+  - name: "FiveColumnCta"
+    displayName: "Five Column CTA"
+    kind: "simple"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/FiveColumnCta.tsx"
+      componentMapKey: "FiveColumnCta"
+      variants: ["Default"]
+    templates:
+      datasource:
+        itemId: "{3B41D9FC-0EDF-48E1-966C-E260339BA815}"
+        path: "/sitecore/templates/Project/Financial/Components/Five Column CTA"
+        fields: ["Text1", "Link1", "Image1", "Description1", "Text2", "Link2", "Image2", "Description2", "Text3", "Link3", "Image3", "Description3", "Text4", "Link4", "Image4", "Description4", "Text5", "Link5", "Image5", "Description5"]
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/Five Column CTA"
+      itemId: ""
+    rendering:
+      itemId: "{333DEF3E-C272-4AD9-A493-8D5CCAE08312}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Page Content/Five Column CTA"
+      componentName: "FiveColumnCta"
+      datasourceRequired: true
+
+  - name: "Features"
+    displayName: "Features"
+    kind: "simple"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/Features.tsx"
+      componentMapKey: "Features"
+      variants: ["Default"]
+    templates:
+      datasource:
+        itemId: "{D3FDDED9-44AE-4410-961C-3320CC82D638}"
+        path: "/sitecore/templates/Project/Financial/Components/Features"
+        fields: ["Image1", "Text1", "Title1", "Image2", "Text2", "Title2", "Eyebrow", "Link", "Text"]
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/Features"
+      itemId: ""
+    rendering:
+      itemId: "{B7EFFFDB-2F0C-4C5E-A8BE-D9F8677F01DA}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Page Content/Features"
+      componentName: "Features"
+      datasourceRequired: true
+
+  - name: "Testimonials"
+    displayName: "Testimonials"
+    kind: "list"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/Testimonials.tsx"
+      componentMapKey: "Testimonials"
+      variants: ["Default"]
+    templates:
+      datasource:
+        itemId: "{91CD4DE0-ED0B-457B-9936-A333E8A874A3}"
+        path: "/sitecore/templates/Project/Financial/Components/Testimonials"
+      child:
+        itemId: "{40472280-0A67-4C52-A06B-79E327AF9F44}"
+        path: "/sitecore/templates/Project/Financial/Components/Testimonial"
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/Testimonials"
+      itemId: ""
+    rendering:
+      itemId: "{F3766B60-C8CE-49AF-9BFE-B2CEE6E287DF}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Page Content/Testimonials"
+      componentName: "Testimonials"
+      datasourceRequired: true
+
+  - name: "Quote"
+    displayName: "Quote"
+    kind: "simple"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/Quote.tsx"
+      componentMapKey: "Quote"
+      variants: ["Default", "Simple"]
+    templates:
+      datasource:
+        itemId: "{CAD49C2A-BD85-44FD-852A-10C1A1C8FD72}"
+        path: "/sitecore/templates/Project/Financial/Components/Quote"
+        fields: ["AuthorName", "AuthorPosition", "Image", "Quote"]
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/Quote"
+      itemId: ""
+    rendering:
+      itemId: "{4B94B6D0-CA8E-4807-BB9A-4C3FBD21504C}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Page Content/Quote"
+      componentName: "Quote"
+      datasourceRequired: true
+
+  - name: "ParallaxBanner"
+    displayName: "Parallax Banner"
+    kind: "simple"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/ParallaxBanner.tsx"
+      componentMapKey: "ParallaxBanner"
+      variants: ["Default"]
+    templates:
+      datasource:
+        itemId: "{28B7F396-DC4A-4116-8C93-3B7909CBEB0E}"
+        path: "/sitecore/templates/Project/Financial/Components/Parallax Banner"
+        fields: ["BackgroundImage", "ForegroundImage", "Link", "Text", "Title"]
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/Parallax Banner"
+      itemId: ""
+    rendering:
+      itemId: "{200920AD-9645-4CB2-B72A-C7D8278E709F}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Page Content/Parallax Banner"
+      componentName: "ParallaxBanner"
+      datasourceRequired: true
+
+  - name: "Accordion"
+    displayName: "Accordion"
+    kind: "list"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/Accordion.tsx"
+      componentMapKey: "Accordion"
+      variants: ["Default"]
+    templates:
+      datasource:
+        itemId: "{9BC52F2F-FEED-47DC-88EC-1946FA308AF0}"
+        path: "/sitecore/templates/Project/Financial/Components/Accordion"
+      child:
+        itemId: "{02FC3E8B-A97F-4A7A-844B-3047E24432A0}"
+        path: "/sitecore/templates/Project/Financial/Components/Accordion Item"
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/Accordion"
+      itemId: ""
+    rendering:
+      itemId: "{5816F979-C8BB-46E9-8EC8-513C6CAF41E6}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Page Content/Accordion"
+      componentName: "Accordion"
+      datasourceRequired: true
+
+  - name: "RichText"
+    displayName: "Rich Text"
+    kind: "simple"
+    category: "Page Content"
+    status: "complete"
+    react:
+      filePath: "src/components/pagecontent/RichText.tsx"
+      componentMapKey: "RichText"
+      variants: ["Default"]
+    templates:
+      datasource:
+        itemId: "{0A7AA373-5ED1-4E9B-9678-22D3C5FAF6DF}"
+        path: "/sitecore/templates/Feature/JSS Experience Accelerator/Page Content/Text"
+        fields: ["Text"]
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Texts"
+      itemId: "{25EF7539-7E7B-421D-924E-0925802A572A}"
+    rendering:
+      itemId: "{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+      path: "/sitecore/layout/Renderings/Feature/JSS Experience Accelerator/Page Content/Rich Text"
+      componentName: "RichText"
+      datasourceRequired: true
+
+  - name: "Footer"
+    displayName: "Footer"
+    kind: "simple"
+    category: "Navigation"
+    status: "complete"
+    react:
+      filePath: "src/components/navigation/Footer.tsx"
+      componentMapKey: "Footer"
+      variants: ["Default", "WithSocials"]
+    templates:
+      datasource:
+        itemId: "{947DB8F8-DC76-453F-ACA1-A27BABFE633B}"
+        path: "/sitecore/templates/Project/Financial/Components/Footer"
+        fields: ["Title1", "Text1", "Title2", "Text2", "Title3", "Text3", "Title4", "Text4", "Copyright", "Link1", "Link2", "Image1", "SocialIcon1", "SocialIcon2", "SocialIcon3", "SocialLink1", "SocialLink2", "SocialLink3", "SocialsTitle"]
+    datasourceFolder:
+      path: "/sitecore/content/education/gbts/Data/Promos/Footer"
+      itemId: ""
+    rendering:
+      itemId: "{771A3F27-6448-44AC-ADD0-E5DE311C6E3B}"
+      path: "/sitecore/layout/Renderings/Project/Financial/Navigation/Footer"
+      componentName: "Footer"
+      datasourceRequired: true
+
+lookups:
+  - path: "/sitecore/content/education/gbts/Data"
+    itemId: "{4ACA95B8-F38E-41F1-B31C-C8FCB11F7931}"
+    lastReadAt: "2026-09-09T02:00:00Z"
+  - path: "/sitecore/templates/Project/Financial/Components"
+    itemId: "{33429731-C234-4706-AF63-439AEB11D72B}"
+    lastReadAt: "2026-09-09T02:00:00Z"
+  - path: "/sitecore/templates/Project/Financial/Folders"
+    itemId: "{D46ED96E-1BD9-4A36-BE81-4573519BDEBE}"
+    lastReadAt: "2026-09-09T02:00:00Z"
+  - path: "/sitecore/templates/Project/Financial/Rendering Parameters"
+    itemId: "{C253C8D5-7F4E-41AF-87E0-E7156C91A1BE}"
+    lastReadAt: "2026-09-09T02:00:00Z"
+  - path: "/sitecore/content/education/gbts/Presentation/Headless Variants"
+    itemId: "{B95401EC-CBC3-4095-8A5D-03399E3E570B}"
+    lastReadAt: "2026-09-09T02:00:00Z"
+  - path: "/sitecore/layout/Renderings/Project/Financial"
+    itemId: "{6630C97B-F037-4F1F-87BC-907C43F167D1}"
+    lastReadAt: "2026-09-09T02:00:00Z"
+  - path: "/sitecore/content/education/gbts/Presentation/Available Renderings/Page Content"
+    itemId: "{F38A0AE9-2370-427F-841D-E6B06D5BB6AD}"
+    lastReadAt: "2026-09-09T02:00:00Z"
+
+verification:
+  mode: "quick"
+  lastValidatedAt: "2026-09-09T02:00:00Z"
+  configConsistency: "pass"
+  rootPaths: "7/7 pass"
+  reactFiles: "18/18 pass"
+  componentMap: "18/18 pass"
+  notes:
+    - "Rebuilt for education/gbts from live Sitecore component metadata and local SXA source."
+    - "Datasource folder IDs are intentionally resolved or created only when the demo content phase begins."

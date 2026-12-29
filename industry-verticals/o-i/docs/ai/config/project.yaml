@@ -1,0 +1,18 @@
+# Sitecore AI project configuration
+# Read by the AI agent at the start of every Sitecore task.
+# Commit this file to the repo. Update it when the project changes.
+#
+# Required fields — agent will ask and create this file if it does not exist.
+
+# XM Cloud site identity
+siteCollection: "manufacturing"
+siteName: "o-i"
+
+# Sitecore SDK used by this repo's React components
+sdk: "@sitecore-content-sdk/nextjs"
+
+# Sitecore item root paths
+# This site uses the shared Financial starter library (same pattern as Akamai).
+# Site content lives under manufacturing/o-i; templates and renderings are Project/Financial.
+renderingsRoot: "/sitecore/layout/Renderings/Project/Financial"
+projectTemplatesRoot: "/sitecore/templates/Project/Financial"

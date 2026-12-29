@@ -1,0 +1,42 @@
+.site-financial {
+  --heading-cta-text-opacity: 1;
+}
+
+.site-services {
+  --heading-cta-text-opacity: 0.65;
+}
+
+.heading-cta {
+  @include respond-to(mobile-large) {
+    padding: 0 $size-padding;
+  }
+
+  .heading-content-wrapper {
+    max-width: 33rem;
+  }
+
+  p {
+    opacity: var(--heading-cta-text-opacity);
+  }
+
+  &.compact {
+    .heading-content-wrapper {
+      max-width: 27rem;
+    }
+  }
+
+  &.gbts-button-only {
+    display: flex;
+    justify-content: center;
+    padding: 0.75rem 1.5rem 2.25rem;
+
+    .button {
+      border-radius: var(--brand-button-radius);
+      padding: 0.6rem 1rem;
+      background: var(--brand-accent);
+      color: var(--brand-accent-foreground);
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+  }
+}

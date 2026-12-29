@@ -1,0 +1,922 @@
+/* Walden University pixel-perfect variants */
+
+.walden-gold-arrow {
+  color: var(--brand-accent);
+  flex-shrink: 0;
+}
+
+.walden-link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--brand-body-font);
+  font-weight: 700;
+  color: var(--brand-primary);
+  text-decoration: none;
+
+  &:hover {
+    color: var(--brand-secondary);
+  }
+}
+
+.component.eyebrow.walden-eyebrow {
+  --walden-eyebrow-bg: #00677f;
+  --walden-eyebrow-apply: #008bb0;
+  --walden-eyebrow-lock: #71c5a1;
+
+  background: var(--walden-eyebrow-bg);
+  color: #fff;
+  padding: 0;
+  font-size: 0.8125rem;
+  letter-spacing: 0.01em;
+  overflow: visible;
+  position: relative;
+  z-index: 30;
+
+  .walden-eyebrow__inner {
+    display: flex;
+    justify-content: flex-end;
+    align-items: stretch;
+    min-height: 44px;
+    width: 100%;
+  }
+
+  .walden-eyebrow__nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 1.35rem;
+    padding: 0 1.25rem;
+  }
+
+  .walden-eyebrow__link,
+  .walden-eyebrow__phone,
+  .walden-eyebrow__apply {
+    color: #fff;
+    font-family: var(--brand-body-font);
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+
+    &:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+  }
+
+  .walden-eyebrow__lock {
+    color: var(--walden-eyebrow-lock);
+    margin-right: 0.4rem;
+    flex-shrink: 0;
+  }
+
+  .walden-eyebrow__login {
+    position: relative;
+    display: flex;
+    align-items: center;
+    align-self: stretch;
+
+    .walden-eyebrow__link {
+      display: inline-flex;
+      align-items: center;
+      height: 100%;
+    }
+
+    &:hover .walden-eyebrow__dropdown,
+    &:focus-within .walden-eyebrow__dropdown {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+
+  .walden-eyebrow__dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 11.5rem;
+    padding: 0.85rem 0 2.75rem;
+    background: var(--walden-eyebrow-bg);
+    border: 1px solid rgb(255 255 255 / 35%);
+    box-shadow: 0 10px 24px rgb(0 0 0 / 18%);
+    opacity: 0;
+    visibility: hidden;
+    z-index: 40;
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: auto 0 0;
+      height: 48%;
+      background: var(--walden-eyebrow-apply);
+      clip-path: polygon(0 38%, 100% 0, 100% 100%, 0 100%);
+      pointer-events: none;
+    }
+
+    a {
+      position: relative;
+      z-index: 1;
+      display: block;
+      padding: 0.4rem 1.15rem;
+      color: #fff;
+      font-family: var(--brand-body-font);
+      font-weight: 700;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .walden-eyebrow__apply {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 1.45rem;
+    background: var(--walden-eyebrow-apply);
+    border-left: 1px solid #fff;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: none;
+      filter: brightness(1.06);
+    }
+  }
+}
+
+.component.header.walden-header {
+  background: var(--brand-header-bg);
+  color: var(--brand-header-fg);
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--brand-border);
+
+  img {
+    max-height: 48px;
+    width: auto;
+  }
+
+  a,
+  .navigation a {
+    font-family: var(--brand-body-font);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--brand-header-fg);
+  }
+}
+
+.component.hero.walden-hero {
+  position: relative;
+  height: min(720px, 88vh);
+  color: #fff;
+  overflow: hidden;
+
+  picture,
+  picture img,
+  .walden-hero__media img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .walden-hero__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgb(0 51 76 / 72%) 0%, rgb(0 51 76 / 18%) 62%, transparent 100%);
+  }
+
+  .walden-hero__content {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 720px;
+    padding: 4rem 0 6rem;
+  }
+
+  .walden-hero__ribbon {
+    display: inline-block;
+    width: fit-content;
+    background: var(--brand-accent);
+    color: var(--brand-accent-foreground);
+    font-family: var(--brand-body-font);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 0.4rem 1.15rem;
+    clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%);
+    margin-bottom: 1.25rem;
+  }
+
+  .walden-hero__title {
+    font-family: var(--brand-heading-font);
+    font-size: clamp(2.4rem, 5vw, 3.75rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: #fff;
+    margin-bottom: 1rem;
+  }
+
+  .walden-hero__text {
+    font-family: var(--brand-body-font);
+    font-size: 1.125rem;
+    line-height: 1.55;
+    color: #fff;
+    max-width: 34rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .walden-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+  }
+
+  .walden-hero__select {
+    appearance: none;
+    min-width: 240px;
+    height: 52px;
+    border: 0;
+    border-radius: var(--brand-button-radius);
+    padding: 0 2.4rem 0 1.1rem;
+    background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%2300334C' d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 1rem center;
+    color: var(--brand-primary);
+    font-family: var(--brand-body-font);
+    font-size: 0.95rem;
+  }
+
+  .button.button-main {
+    height: 52px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+.component.four-column-cta.walden-program-finder {
+  background: var(--brand-primary);
+  color: #fff;
+  padding: 1.75rem 0;
+  margin-top: 0;
+  position: relative;
+  z-index: 2;
+
+  img {
+    height: auto;
+  }
+
+  .walden-finder {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.25rem 1.5rem;
+  }
+
+  .walden-finder__search-col {
+    flex: 1 1 280px;
+    min-width: 240px;
+  }
+
+  .walden-finder__buttons {
+    flex: 1 1 360px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+  }
+
+  .walden-finder__label {
+    font-family: var(--brand-body-font);
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .walden-finder__search {
+    width: 100%;
+    height: 52px;
+    border: 0;
+    border-radius: 0.5rem;
+    padding: 0 1rem 0 2.6rem;
+    background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%2300334C' stroke-width='2' viewBox='0 0 24 24'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-3-3'/%3E%3C/svg%3E") no-repeat 0.85rem center;
+    font-family: var(--brand-body-font);
+    color: var(--brand-primary);
+  }
+
+  .walden-finder__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 56px;
+    width: 100%;
+    background: var(--brand-secondary);
+    color: #fff;
+    border-radius: 0.5rem;
+    font-family: var(--brand-body-font);
+    font-weight: 700;
+    text-decoration: none;
+    padding: 0.75rem 1rem;
+
+    &:hover {
+      filter: brightness(1.1);
+      color: #fff;
+    }
+  }
+}
+
+.component.features.walden-features {
+  background: var(--brand-muted);
+  padding: 5rem 0;
+
+  .walden-features__heading {
+    font-family: var(--brand-heading-font);
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    font-weight: 700;
+    color: var(--brand-primary);
+    margin-bottom: 1.25rem;
+  }
+
+  .walden-features__copy {
+    font-family: var(--brand-body-font);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: var(--brand-fg);
+    margin-bottom: 1.5rem;
+  }
+
+  .walden-features__item {
+    display: flex;
+    gap: 1rem;
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--brand-border);
+  }
+
+  .walden-features__icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    color: var(--brand-secondary);
+  }
+
+  .walden-features__item-title {
+    font-family: var(--brand-body-font);
+    font-weight: 800;
+    color: var(--brand-primary);
+    margin-bottom: 0.25rem;
+  }
+}
+
+.component.promo-cta.walden-promo,
+.component.promo-cta.walden-education,
+.component.promo-cta.walden-goals {
+  background: var(--brand-muted);
+  padding: 4.5rem 0;
+
+  .walden-promo__title,
+  .walden-education__title,
+  .walden-goals__title {
+    font-family: var(--brand-heading-font);
+    font-size: clamp(1.85rem, 3.4vw, 2.6rem);
+    font-weight: 700;
+    color: var(--brand-primary);
+    line-height: 1.2;
+    margin-bottom: 1rem;
+  }
+
+  .walden-promo__eyebrow,
+  .walden-education__eyebrow,
+  .walden-goals__eyebrow {
+    font-family: var(--brand-body-font);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--brand-secondary);
+    margin-bottom: 0.75rem;
+  }
+
+  .walden-promo__text,
+  .walden-education__text,
+  .walden-goals__text {
+    font-family: var(--brand-body-font);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: var(--brand-card-radius);
+  }
+}
+
+.component.promo-cta.walden-education {
+  background: var(--brand-bg);
+
+  .walden-education__heading {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .walden-education__tabs {
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .walden-education__tab {
+    border: 1px solid var(--brand-border);
+    background: var(--brand-muted);
+    color: var(--brand-primary);
+    border-radius: var(--brand-button-radius);
+    padding: 0.55rem 1.4rem;
+    font-family: var(--brand-body-font);
+    font-weight: 700;
+    font-size: 0.9rem;
+
+    &.is-active {
+      background: var(--brand-primary);
+      color: #fff;
+      border-color: var(--brand-primary);
+    }
+  }
+}
+
+.component.heading-cta.walden-heading-cta {
+  background: var(--brand-primary);
+  color: #fff;
+  padding: 2.25rem 0;
+
+  .walden-heading-cta__eyebrow {
+    display: inline-block;
+    background: var(--brand-secondary);
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  h2 {
+    font-family: var(--brand-heading-font);
+    font-size: clamp(1.6rem, 3vw, 2.15rem);
+    color: #fff;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: rgb(255 255 255 / 88%);
+    margin-bottom: 0;
+  }
+}
+
+.component.promo-cta.walden-quality {
+  background: var(--brand-bg);
+  padding: 4.5rem 0;
+
+  .walden-quality__title {
+    font-family: var(--brand-heading-font);
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    color: var(--brand-primary);
+    margin-bottom: 1rem;
+  }
+
+  .walden-quality__card {
+    border: 1px solid var(--brand-border);
+    background: #fff;
+    padding: 2.5rem 2rem;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 8px 28px rgb(0 51 76 / 6%);
+  }
+
+  .walden-quality__subtitle {
+    font-family: var(--brand-heading-font);
+    font-size: 1.35rem;
+    color: var(--brand-primary);
+    margin-top: 1rem;
+  }
+}
+
+.component.four-column-cta.walden-interest-grid {
+  background: var(--brand-muted);
+  padding: 4.5rem 0;
+
+  a:hover img {
+    transform: none;
+  }
+
+  img {
+    height: auto;
+    width: 2.25rem;
+    object-fit: contain;
+    border-radius: 0;
+  }
+
+  .walden-interest__heading {
+    text-align: center;
+    font-family: var(--brand-heading-font);
+    font-size: clamp(2rem, 4vw, 2.6rem);
+    color: var(--brand-primary);
+    margin-bottom: 2.5rem;
+  }
+
+  .walden-interest__card {
+    background: #fff;
+    box-shadow: 0 10px 28px rgb(0 51 76 / 8%);
+    padding: 1.75rem 1.5rem 3rem;
+    min-height: 24rem;
+    height: 100%;
+  }
+
+  .walden-interest__icon {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    color: #1b8a8a;
+    min-height: 2.25rem;
+  }
+
+  .walden-interest__image-field {
+    display: inline-flex;
+    min-width: 2.25rem;
+    min-height: 2.25rem;
+
+    &.is-fallback img {
+      position: absolute;
+      width: 2.25rem;
+      height: 2.25rem;
+      opacity: 0;
+    }
+  }
+
+  .walden-interest__icon-fallback {
+    display: inline-flex;
+    color: #1b8a8a;
+  }
+
+  .walden-interest__title {
+    display: block;
+    font-family: var(--brand-body-font);
+    font-size: 0.95rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--brand-primary);
+    margin-bottom: 0.35rem;
+    line-height: 1.3;
+    min-height: 1.3em;
+  }
+
+  .walden-interest__text {
+    font-family: var(--brand-body-font);
+    font-size: 0.8rem;
+    color: var(--brand-muted-fg);
+    margin-bottom: 0.85rem;
+    min-height: 1.2em;
+  }
+
+  .walden-interest__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--brand-border);
+    color: var(--brand-primary);
+    font-family: var(--brand-body-font);
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+
+    span:first-child {
+      flex: 1;
+    }
+
+    &:hover {
+      color: var(--brand-secondary);
+    }
+  }
+
+  .walden-interest__arrow {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--brand-accent);
+    color: var(--brand-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+}
+
+.component.quote.walden-quote {
+  background: var(--brand-muted);
+  padding: 4.5rem 0;
+
+  .walden-quote__media img {
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+  }
+
+  .walden-quote__card {
+    background: #fff;
+    padding: 2.5rem 2rem;
+    box-shadow: 0 10px 30px rgb(0 51 76 / 8%);
+  }
+
+  blockquote {
+    font-family: var(--brand-heading-font);
+    font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+    color: var(--brand-primary);
+    line-height: 1.4;
+    margin-bottom: 1.25rem;
+  }
+
+  .author-name {
+    font-weight: 800;
+    color: var(--brand-primary);
+  }
+}
+
+.component.promo-cta.walden-goals {
+  background: var(--brand-bg);
+
+  .walden-goals__stat {
+    font-family: var(--brand-heading-font);
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--brand-primary);
+    line-height: 1;
+    margin-bottom: 0.75rem;
+  }
+}
+
+.component.cta-banner.walden-trust {
+  background: var(--brand-primary);
+  color: #fff;
+  padding: 2.5rem 0;
+
+  .walden-trust__icon img {
+    max-height: 110px;
+    width: auto;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--brand-heading-font);
+    font-size: 1.65rem;
+    color: #fff;
+    margin-bottom: 0.75rem;
+  }
+
+  .text-content,
+  p {
+    color: rgb(255 255 255 / 90%);
+  }
+}
+
+.component.promo-cta.walden-link-card {
+  background: var(--brand-muted);
+  padding: 4.5rem 0;
+
+  .walden-link-card__media img {
+    width: 100%;
+    min-height: 320px;
+    object-fit: cover;
+  }
+
+  .walden-link-card__card {
+    background: #fff;
+    padding: 2.25rem 2rem;
+    box-shadow: 0 12px 32px rgb(0 51 76 / 8%);
+  }
+
+  .walden-link-card__eyebrow {
+    font-family: var(--brand-body-font);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--brand-primary);
+    margin-bottom: 0.75rem;
+  }
+
+  .walden-link-card__title {
+    font-family: var(--brand-heading-font);
+    font-size: 1.75rem;
+    color: var(--brand-primary);
+    margin-bottom: 1.25rem;
+  }
+
+  .walden-link-card__item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.85rem 0;
+    border-bottom: 1px solid var(--brand-border);
+    color: var(--brand-primary);
+    font-weight: 700;
+    text-decoration: none;
+
+    &:hover {
+      color: var(--brand-secondary);
+    }
+  }
+}
+
+.component.accordion.walden-accordion {
+  background: var(--brand-primary);
+  color: #fff;
+  padding: 4.5rem 0;
+
+  .walden-accordion__heading {
+    font-family: var(--brand-heading-font);
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    color: #fff;
+    margin-bottom: 2rem;
+  }
+
+  .walden-accordion__item {
+    border-bottom: 1px solid rgb(255 255 255 / 22%);
+  }
+
+  .walden-accordion__button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    background: none;
+    border: 0;
+    color: #fff;
+    text-align: left;
+    padding: 1.15rem 0;
+    font-family: var(--brand-body-font);
+    font-size: 1.15rem;
+    font-weight: 600;
+  }
+
+  .walden-accordion__icon {
+    width: 28px;
+    height: 28px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .walden-accordion__content {
+    padding: 0 2.5rem 1.25rem 0;
+    color: rgb(255 255 255 / 88%);
+    font-family: var(--brand-body-font);
+  }
+}
+
+.component.footer.walden-footer {
+  background-color: var(--brand-footer-bg);
+  background-image: url('https://www.waldenu.edu/themes/custom/wal_base_2024/images/W.png');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: auto;
+  color: var(--brand-footer-fg);
+  font-size: 1rem;
+  padding: 3.5rem 0 2.5rem;
+
+  .title,
+  .eyebrow-accent {
+    font-family: var(--brand-body-font);
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #fff;
+  }
+
+  a,
+  .links,
+  .links p,
+  .links li,
+  .links a,
+  .footnote {
+    color: rgb(255 255 255 / 86%);
+    font-family: var(--brand-body-font);
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.7;
+  }
+
+  hr {
+    display: none;
+  }
+
+  .links-socials,
+  .walden-footer__socials {
+    display: flex !important;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 0.85rem;
+    position: relative;
+
+    a {
+      position: relative !important;
+      display: inline-flex !important;
+      align-items: center;
+      justify-content: center;
+      width: 1.75rem;
+      height: 1.75rem;
+      margin: 0;
+      background: none;
+      border-radius: 0;
+    }
+
+    img,
+    span,
+    picture {
+      position: static !important;
+      inset: auto !important;
+      width: 1.25rem !important;
+      height: 1.25rem !important;
+      max-width: 1.25rem;
+      object-fit: contain;
+      transform: none !important;
+      filter: brightness(0) invert(1);
+    }
+  }
+
+  .walden-footer__bottom {
+    text-align: center;
+    padding: 3rem 0 1rem;
+    font-family: var(--brand-body-font);
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: #fff;
+
+    p {
+      max-width: 52rem;
+      margin: 0 auto 0.85rem;
+    }
+
+    a {
+      color: #fff;
+      text-decoration: underline;
+    }
+  }
+
+  .walden-footer__marks {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5rem 3.5rem;
+    margin-bottom: 2rem;
+
+    img {
+      height: 4.25rem;
+      width: auto;
+      max-width: 9rem;
+      object-fit: contain;
+    }
+
+    img.is-knockout {
+      filter: brightness(0) invert(1);
+    }
+  }
+
+  .walden-footer__legal {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.65rem;
+    margin-top: 1.25rem !important;
+
+    span {
+      opacity: 0.7;
+    }
+  }
+}

@@ -1,0 +1,65 @@
+@import 'src/assets/sass/abstracts/vars';
+
+.dark {
+  body {
+    background: var(--bg-body, #333);
+    color: var(--text-body, #fff);
+  }
+
+  a {
+    color: var(--text-colored, #0098c3);
+
+    &:hover {
+      color: var(--bg-accent, #0098c3);
+    }
+  }
+
+  .button-main,
+  .button-success,
+  .button-accent,
+  .button-warning {
+    &,
+    &:hover {
+      color: #fff;
+    }
+  }
+
+  .eyebrow {
+    background-color: var(--bg-body, #333);
+    color: var(--text-footer, #ccc);
+
+    .eyebrow-nav__events {
+      background-color: transparent;
+    }
+
+    .language-switcher {
+      color: var(--text-body, #fff);
+    }
+  }
+
+  .header {
+    background-color: var(--bg-main, #444);
+    color: var(--text-body, #fff);
+  }
+
+  .footer {
+    background-color: var(--bg-footer, #333);
+    color: var(--text-footer, #ccc);
+  }
+
+  .page-background {
+    .background-content {
+      background-color: var(--bg-main-alt, #333);
+    }
+  }
+
+  .rich-text {
+    color: var(--text-body, #fff);
+  }
+
+  .navigation.navigation-horizontal {
+    .menu-humburger span {
+      background-color: #fff;
+    }
+  }
+}

@@ -1,0 +1,37 @@
+@import 'src/assets/sass/abstracts/vars';
+
+.eyebrow.dwyer-omega-eyebrow {
+  background: #fff;
+  color: #1c1c1c;
+  padding: 0;
+
+  a,
+  a:link,
+  a:visited,
+  a:hover {
+    color: #1c1c1c;
+    border-bottom-color: transparent;
+  }
+}
+
+.eyebrow {
+  color: var(--text-footer);
+  background-color: var(--bg-footer);
+  width: 100%;
+  transition: 0.4s;
+
+  @include respond-to(mobile-large) {
+    padding: 0 $size-padding;
+  }
+
+  .col-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 2rem;
+  }
+}
+
+.site-services .eyebrow .container {
+  border-bottom: 1px solid var(--border-color);
+}
