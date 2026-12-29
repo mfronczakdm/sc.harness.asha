@@ -1,0 +1,120 @@
+.hero-banner {
+  margin-top: 5rem;
+  margin-bottom: 5rem;
+
+  @include respond-to(mobile-large) {
+    margin-top: $component-margin;
+    margin-bottom: $component-margin;
+    padding-left: $size-padding;
+    padding-right: $size-padding;
+  }
+
+  &.with-dotted-accents {
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+
+    @include respond-to(mobile-large) {
+      margin-top: $component-margin;
+    }
+
+    .img-column {
+      flex-basis: 40%;
+
+      img {
+        max-height: 520px;
+      }
+    }
+  }
+
+  &:not(.with-dotted-accents) {
+    .dotted-accent {
+      display: none;
+    }
+  }
+
+  &:not(.with-icon-accent) {
+    .icon-accent {
+      display: none;
+    }
+  }
+
+  &.bordered {
+    .img-column img {
+      border-radius: var(--roundness);
+      border: 1px solid var(--border-color);
+    }
+  }
+
+  .hero-row {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+
+    @include respond-to(mobile-large) {
+      flex-direction: column;
+      gap: 2rem;
+    }
+  }
+
+  .content-column {
+    position: relative;
+    flex-basis: 50%;
+    max-width: 560px;
+
+    @include respond-to(mobile-large) {
+      flex-basis: 100%;
+      max-width: 100%;
+      margin-right: 0;
+      margin-bottom: 0;
+    }
+
+    .rich-content {
+      opacity: 1;
+      font-size: 1.0625rem;
+      line-height: 1.7;
+    }
+  }
+
+  .img-column {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin-left: auto;
+    flex-basis: 50%;
+    padding-left: $size-padding;
+
+    @include respond-to(mobile-large) {
+      margin-right: auto;
+      padding-left: 0;
+      width: 100%;
+    }
+
+    .img-wrapper {
+      position: relative;
+      width: 100%;
+    }
+
+    img {
+      width: 100%;
+      max-height: 420px;
+      object-fit: cover;
+      border-radius: var(--roundness);
+      box-shadow: var(--shadow-md);
+    }
+  }
+
+  .icon-accent {
+    position: absolute;
+    top: 0;
+    left: calc(100% + 1rem);
+    z-index: 2;
+
+    @include respond-to(mobile-horizontal) {
+      display: none;
+    }
+  }
+
+  .dotted-accent {
+    display: none;
+  }
+}
